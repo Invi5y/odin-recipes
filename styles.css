@@ -1,0 +1,12 @@
+.images{
+    border:2px solid black;
+}
+
+body{
+    background-color:aliceblue;
+    font-family: "Times New Roman", Times, serif; 
+}
+
+#pound-cake{
+    border: none;
+}
